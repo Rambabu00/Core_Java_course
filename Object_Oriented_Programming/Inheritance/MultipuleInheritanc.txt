@@ -1,0 +1,3 @@
+// multipule inheritance is not possible using inheritance concept
+// due to if A and B are parents of c class c wants show method c class don't have that method and A,B both are having show method so complier confuse which parent show method execute so multipule 
+inheritance is not possible using inheritance concept

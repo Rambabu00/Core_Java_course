@@ -1,0 +1,11 @@
+// casting is nothing but changing one type data to another data type
+
+
+like int num = 10;
+      double num1 = 10.3;
+
+      int num2 = (int) num1 // here change double to int this is called type casting
+
+
+
+      like this same for class objects type casting 

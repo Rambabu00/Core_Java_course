@@ -1,0 +1,9 @@
+// exceptions we can handle but errors we can't
+
+// exceptions are 3 types
+/// 1. complie excepections- these are errors occur during complie time so we can easly retife them-- example syntax errors, typing mistake
+/// 2. Runtime excepections- these are errors occur during Runtime so we don't know easly but we can handle them-- example- AirthmeticExcepection, etc..
+/// 3. Logical errors - these are errors occur when our logic is not working properly 
+
+
+using try-catch to handle, and throw keyword and throws keyword

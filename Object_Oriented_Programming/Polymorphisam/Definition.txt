@@ -1,0 +1,3 @@
+// polymorphisam means many behaviours based on situtation
+// polymorphisam are two types one is complieTime polymorphisam and another one is RunTime polymorphisam or dynamic dispatch
+//polymorphisam - poly means many morphisam means behaviour
